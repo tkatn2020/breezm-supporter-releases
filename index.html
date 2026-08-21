@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>브리즘 서포터 다운로드</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css"
+    />
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #060d1f;
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: #8aaaff;
+      }
+      a:hover {
+        color: #b3c7ff;
+      }
+      @keyframes bz-glow {
+        0%,
+        100% {
+          box-shadow: 0 16px 40px -14px rgba(51, 102, 255, 0.8),
+            inset 0 1px 0 rgba(255, 255, 255, 0.28);
+        }
+        50% {
+          box-shadow: 0 24px 62px -14px rgba(51, 102, 255, 0.95),
+            inset 0 1px 0 rgba(255, 255, 255, 0.28);
+        }
+      }
+      @keyframes bz-blink {
+        0%,
+        100% {
+          opacity: 0.35;
+        }
+        50% {
+          opacity: 1;
+        }
+      }
+      .bz-dl:hover {
+        background: #4c7bff !important;
+        transform: translateY(-3px);
+      }
+      .bz-step:hover {
+        background: rgba(255, 255, 255, 0.05);
+      }
+      .bz-card {
+        background: rgba(255, 255, 255, 0.035);
+        border: 1px solid rgba(255, 255, 255, 0.075);
+        border-radius: 20px;
+        padding: clamp(22px, 3vw, 32px);
+      }
+      .bz-eyebrow {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.24em;
+        color: #5470b5;
+      }
+      .bz-h2 {
+        margin: 8px 0 20px;
+        font-size: 21px;
+        font-weight: 700;
+        color: #fff;
+        letter-spacing: -0.02em;
+      }
+      .bz-num {
+        flex: 0 0 26px;
+        height: 26px;
+        margin-top: 2px;
+        border-radius: 8px;
+        background: rgba(51, 102, 255, 0.18);
+        color: #9db8ff;
+        font-size: 12.5px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .bz-step {
+        display: flex;
+        gap: 14px;
+        padding: 11px 12px;
+        border-radius: 12px;
+        transition: background 0.16s;
+      }
+      .bz-step span:last-child {
+        font-size: 15px;
+        color: #c9d3ee;
+      }
+      .bz-step b {
+        color: #fff;
+      }
+      code {
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.13);
+        border-radius: 6px;
+        padding: 2px 7px;
+        font-family: ui-monospace, Consolas, monospace;
+        font-size: 12.5px;
+        color: #dbe4ff;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="
+        width: 100%;
+        min-height: 100vh;
+        background: #060d1f;
+        color: #eaf0ff;
+        font-family: Pretendard, -apple-system, system-ui, sans-serif;
+        line-height: 1.65;
+      "
+    >
+      <!-- 헤더 -->
+      <div
+        style="
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 20px clamp(20px, 4vw, 56px);
+          position: relative;
+          z-index: 3;
+        "
+      >
+        <div style="display: flex; align-items: center; gap: 12px">
+          <img
+            src="./logo-breezm-white.png"
+            alt="breezm"
+            style="display: block; height: 26px; width: auto"
+          />
+          <span
+            style="width: 1px; height: 13px; background: rgba(255, 255, 255, 0.22)"
+          ></span>
+          <span style="font-size: 13px; color: #8f9dc4">supporter</span>
+        </div>
+        <span style="font-size: 12px; color: #7987ad">매장 내부 배포용</span>
+      </div>
+
+      <!-- 히어로: 3D 렌즈 + 다운로드 -->
+      <div
+        style="
+          position: relative;
+          min-height: clamp(520px, 74vh, 720px);
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+          margin-top: -62px;
+          padding: 82px clamp(20px, 5vw, 56px) 62px;
+        "
+      >
+        <lens-scene
+          speed="1"
+          style="position: absolute; inset: 0; width: 100%; height: 100%"
+        ></lens-scene>
+        <div
+          style="
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background: radial-gradient(
+              ellipse 46% 52% at 50% 50%,
+              rgba(51, 102, 255, 0.22) 0%,
+              rgba(51, 102, 255, 0.06) 48%,
+              rgba(6, 13, 31, 0) 72%
+            );
+          "
+        ></div>
+        <div
+          style="
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background: radial-gradient(
+              ellipse 52% 46% at 50% 52%,
+              rgba(6, 13, 31, 0.5) 0%,
+              rgba(6, 13, 31, 0.26) 52%,
+              rgba(6, 13, 31, 0.62) 80%,
+              #060d1f 100%
+            );
+          "
+        ></div>
+
+        <div
+          style="
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            pointer-events: none;
+            max-width: 760px;
+          "
+        >
+          <div
+            style="
+              font-size: 11.5px;
+              font-weight: 600;
+              letter-spacing: 0.36em;
+              color: #7e9dff;
+            "
+          >
+            BREEZM SUPPORTER
+          </div>
+          <h1
+            style="
+              margin: 18px 0 0;
+              font-size: clamp(40px, 6.6vw, 78px);
+              line-height: 1.04;
+              font-weight: 700;
+              letter-spacing: -0.045em;
+              color: #fff;
+            "
+          >
+            브리즘 서포터
+          </h1>
+          <p
+            style="
+              margin: 16px 0 0;
+              font-size: clamp(15px, 1.6vw, 17px);
+              color: #a7b4d6;
+            "
+          >
+            브리즘 점장 업무 서포터 프로그램 · Windows 전용
+          </p>
+          <div style="margin-top: 34px">
+            <a
+              class="bz-dl"
+              href="https://github.com/tkatn2020/breezm-supporter-releases/releases/latest/download/breezm-supporter-setup.exe"
+              style="
+                pointer-events: auto;
+                display: inline-flex;
+                align-items: center;
+                gap: 12px;
+                background: #3366ff;
+                color: #fff;
+                text-decoration: none;
+                font-size: 18px;
+                font-weight: 700;
+                padding: 19px 40px;
+                border-radius: 999px;
+                animation: bz-glow 3.6s ease-in-out infinite;
+                transition: transform 0.18s cubic-bezier(0.2, 0.7, 0.3, 1),
+                  background 0.18s;
+              "
+            >
+              <svg
+                width="19"
+                height="19"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 3v12"></path>
+                <path d="M7 11l5 5 5-5"></path>
+                <path d="M4 20h16"></path>
+              </svg>
+              Windows용 다운로드
+            </a>
+          </div>
+          <p style="margin: 16px 0 0; font-size: 13px; color: #7c89ac">
+            Windows 10 이상 · 설치 파일(.exe)
+          </p>
+        </div>
+
+        <div
+          style="
+            position: absolute;
+            bottom: 26px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            padding: 8px 15px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 12px;
+            color: #a9b6d8;
+            backdrop-filter: blur(6px);
+            white-space: nowrap;
+          "
+        >
+          <span
+            style="
+              width: 6px;
+              height: 6px;
+              border-radius: 50%;
+              background: #7e9dff;
+              animation: bz-blink 1.8s ease-in-out infinite;
+            "
+          ></span>
+          렌즈를 드래그해 돌려보세요
+        </div>
+      </div>
+
+      <!-- 안내 카드 -->
+      <div
+        style="
+          background: #080f24;
+          padding: clamp(36px, 5vw, 56px) clamp(20px, 4vw, 56px)
+            clamp(36px, 4vw, 48px);
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+          gap: 26px;
+          max-width: 1360px;
+          margin: 0 auto;
+        "
+      >
+        <div class="bz-card">
+          <div class="bz-eyebrow">STEP 01–04</div>
+          <h2 class="bz-h2">설치 방법</h2>
+          <div style="display: flex; flex-direction: column; gap: 2px">
+            <div class="bz-step">
+              <span class="bz-num">1</span
+              ><span>위 버튼을 눌러 설치 파일을 내려받습니다.</span>
+            </div>
+            <div class="bz-step">
+              <span class="bz-num">2</span
+              ><span>내려받은 파일을 <b>두 번 클릭</b>해 실행합니다.</span>
+            </div>
+            <div class="bz-step">
+              <span class="bz-num">3</span
+              ><span
+                >파란색 경고창이 뜨면 <b>「추가 정보」</b>를 누른 뒤
+                <b>「실행」</b>을 누릅니다.</span
+              >
+            </div>
+            <div class="bz-step">
+              <span class="bz-num">4</span
+              ><span>안내에 따라 설치를 마치면 바탕화면에 아이콘이 생깁니다.</span>
+            </div>
+          </div>
+          <div
+            style="
+              margin-top: 18px;
+              background: rgba(242, 169, 59, 0.09);
+              border: 1px solid rgba(242, 169, 59, 0.22);
+              border-radius: 14px;
+              padding: 18px 20px;
+            "
+          >
+            <div
+              style="
+                font-size: 14px;
+                font-weight: 700;
+                color: #ffce7a;
+                margin-bottom: 5px;
+              "
+            >
+              ⚠ 「Windows의 PC 보호」 경고가 뜨는 이유
+            </div>
+            <div style="font-size: 14px; color: #dccdb1">
+              매장 내부용으로 직접 만든 프로그램이라 유료 인증서를 넣지
+              않았습니다. Windows가 처음 보는 프로그램이라며 경고를 띄우는
+              것으로, <b style="color: #ffce7a">「추가 정보 → 실행」</b>을 누르면
+              정상 설치됩니다. 바이러스가 아닙니다.
+            </div>
+          </div>
+        </div>
+
+        <div class="bz-card">
+          <div class="bz-eyebrow">SETUP</div>
+          <h2 class="bz-h2">처음 실행 후 설정</h2>
+          <div style="display: flex; flex-direction: column; gap: 2px">
+            <div class="bz-step">
+              <span class="bz-num">1</span
+              ><span
+                ><b>매장 아이디·비밀번호</b>로 로그인합니다.
+                <span style="color: #8a97ba">(계정은 조엘에게 문의)</span></span
+              >
+            </div>
+            <div class="bz-step">
+              <span class="bz-num">2</span
+              ><span
+                >왼쪽 맨 아래 매장 이름 옆 <b>톱니바퀴(⚙)</b>를 누릅니다.</span
+              >
+            </div>
+            <div class="bz-step">
+              <span class="bz-num">3</span
+              ><span
+                ><b>담당 안경사</b> 이름을 추가하고 저장합니다.
+                <span style="color: #8a97ba"
+                  >(여정 맵·고객 담당·PDF 인식에 사용)</span
+                ></span
+              >
+            </div>
+            <div class="bz-step">
+              <span class="bz-num">4</span
+              ><span
+                >같은 화면 아래 <b>Google Gemini API 키</b>를 입력합니다.
+                <span style="color: #8a97ba"
+                  >(PDF 차트 스캔·AI 어시스턴트에 필요)</span
+                ></span
+              >
+            </div>
+          </div>
+          <div
+            style="
+              margin-top: 14px;
+              background: rgba(255, 255, 255, 0.03);
+              border: 1px solid rgba(255, 255, 255, 0.08);
+              border-radius: 14px;
+              padding: 16px 18px;
+              font-size: 13.5px;
+              color: #a9b6d8;
+            "
+          >
+            <div
+              style="
+                color: #fff;
+                font-weight: 600;
+                margin-bottom: 6px;
+                font-size: 13.5px;
+              "
+            >
+              API 키 무료 발급
+            </div>
+            <a
+              href="https://aistudio.google.com/apikey"
+              target="_blank"
+              rel="noreferrer"
+              >aistudio.google.com/apikey</a
+            >
+            → 구글 로그인 → 「API 키 만들기」 → <code>AIza…</code> 값을 복사해
+            붙여넣기
+          </div>
+          <div
+            style="
+              margin-top: 14px;
+              background: rgba(51, 102, 255, 0.1);
+              border: 1px solid rgba(51, 102, 255, 0.26);
+              border-radius: 14px;
+              padding: 18px 20px;
+            "
+          >
+            <div
+              style="
+                font-size: 14px;
+                font-weight: 700;
+                color: #a9c1ff;
+                margin-bottom: 5px;
+              "
+            >
+              🔒 데이터는 매장 컴퓨터에만 저장됩니다
+            </div>
+            <div style="font-size: 14px; color: #bcc9ee">
+              고객·주문·재고 정보는 이 컴퓨터 안에만 저장되며 외부 서버로
+              전송되지 않습니다. 매장마다 데이터가 독립적으로 관리됩니다.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        style="
+          max-width: 1360px;
+          margin: 0 auto;
+          display: flex;
+          flex-wrap: wrap;
+          gap: 12px;
+          align-items: center;
+          justify-content: space-between;
+          padding: 20px clamp(20px, 4vw, 56px) 40px;
+          border-top: 1px solid rgba(255, 255, 255, 0.07);
+          font-size: 12.5px;
+          color: #6f7c9e;
+        "
+      >
+        <span>문의는 조엘에게 연락해 주세요.</span>
+        <span>breezm supporter · Windows</span>
+      </div>
+    </div>
+
+    <script type="module" src="./breezm-scenes.js"></script>
+  </body>
+</html>
