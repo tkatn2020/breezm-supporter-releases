@@ -320,7 +320,9 @@
           padding: clamp(36px, 5vw, 56px) clamp(20px, 4vw, 56px)
             clamp(36px, 4vw, 48px);
           display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+          /* 카드가 2개뿐이라 3열이 되면 빈 칸이 생긴다. 넓은 화면에서도
+             최대 2열로 묶고, 좁아지면 1열로 접히게 한다. */
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
           gap: 26px;
           max-width: 1360px;
           margin: 0 auto;
