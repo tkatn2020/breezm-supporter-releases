@@ -4,11 +4,15 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>브리즘 서포터 다운로드</title>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css"
-    />
     <style>
+      /* 보안 감사 D(2026-12-18): 바깥 CDN(jsdelivr)을 부르지 않는다 — 글꼴과 three.js 를 이 페이지 옆에 둔다 */
+      @font-face {
+        font-family: "Pretendard";
+        src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
+        font-weight: 100 900;
+        font-style: normal;
+        font-display: swap;
+      }
       html,
       body {
         margin: 0;

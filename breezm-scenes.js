@@ -1,7 +1,8 @@
 /* 브리즘 다운로드 페이지 — 3D 렌즈 씬 (Claude Design 시안)
    Three.js 기반 웹 컴포넌트 <lens-scene>. 드래그로 렌즈를 돌릴 수 있다. */
 
-import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js";
+// 보안 감사 D(2026-12-18): jsdelivr 대신 이 페이지 옆의 사본(npm three@0.160.1, 같은 판)을 쓴다 — 설치 버튼이 있는 페이지라 바깥 스크립트를 들이지 않는다
+import * as THREE from "./vendor/three.module.js";
 
 const lerp = (a, b, t) => a + (b - a) * t;
 
